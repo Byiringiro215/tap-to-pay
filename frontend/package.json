@@ -1,0 +1,16 @@
+{
+  "name": "tap-to-pay-frontend",
+  "version": "1.2.0",
+  "description": "RFID Tap-to-Pay Frontend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node init && node server.js",
+    "dev": "node init && nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
